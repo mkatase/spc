@@ -1,4 +1,5 @@
 @note
+- Edit Date: 2026-12-07 Update kernel version
 - Edit Date: 2026-12-06 Update kernel version
 - Edit Date: 2026-11-28 Update tool version
 - Edit Date: 2026-11-17 Update kernel version
@@ -81,7 +82,7 @@ GUIツールを立ち上げるまでもない「ちょっとした図案」を�
 ## 環境
 @end
 @common
-- cargo 1.100.1 on Fedora 45 (7.3.7-300)
+- cargo 1.100.1 on Fedora 45 (7.3.8-300)
 
 @end
 #-----------------------------------------------------------------------
