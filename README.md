@@ -12,7 +12,7 @@ Survival Painter (SPC) is designed to render shapes like circles and rectangles 
 It is a drawing tool for developers who prefer staying in their text editor to construct quick diagrams or pixel-perfect logic without launching heavy GUI applications.
 
 ## Environment
-- cargo 1.100.1 on Fedora 45 (7.3.8-300)
+- cargo 1.100.1 on Fedora 45 (7.3.9-300)
 
 ## Build and Install
 
